@@ -1,0 +1,543 @@
+/* -------------------------------- ОБЩИЕ СТИЛИ -------------------------------- */
+body {
+    font-family: sen;
+    font-weight: 400;
+    font-size: 14px;
+}
+
+.container {
+    max-width: 970px;
+    padding: 0 15px;
+    margin: 0 auto;
+}
+
+p {
+    color: #6a859c;
+    line-height: 1.8;
+}
+
+.hide {
+    display: none !important;
+}
+
+.titles {
+    margin-bottom: 60px;
+}
+
+.title {
+    margin-bottom: 20px;
+
+    font-size: 30px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: #676770;
+}
+
+.subtitle {
+    font-size: 16px;
+    line-height: 1.2;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #8e8e9c;
+}
+
+.common_section {
+    text-align: center;
+    padding: 80px 0;
+}
+
+.common_section--dark {
+    background-color: #282936;
+}
+
+.common_section--dark * {
+    color: #ffffff;
+}
+
+.common_section--dark .subtitle {
+    color: #8e8e9c;
+}
+
+/* -------------------------------- HEADER -------------------------------- */
+
+.header {
+    padding: 20px 0;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+
+    background-color: #ffffff;
+    box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.2)
+}
+
+.header_container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 35px;
+    letter-spacing: 10px;
+    text-transform: uppercase;
+    color: #aa134f;
+}
+
+.nav ul {
+    display: flex;
+}
+
+.nav li+li {
+    margin-left: 40px;
+}
+
+.nav a {
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    color: #0082f3;
+}
+
+.nav a:active {
+    color: #006bc9;
+}
+
+/* -------------------------------- MAIN -------------------------------- */
+/* -------------------------------- BLOCK-1 -------------------------------- */
+
+.welcome {
+    color: #ffffff;
+    text-align: center;
+    min-height: 600px;
+    padding: 195px 0;
+    background-color: #282936;
+    background-image: url("/Images/asphalt-road-long-exposure-betwen-mountains-as.jpg");
+    background-size: cover;
+    background-position: bottom;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.title-1 {
+    margin-bottom: 80px;
+    font-size: 60px;
+    line-height: 2;
+    letter-spacing: 4px;
+}
+
+.wel_links>*+* {
+    margin-left: 20px;
+    margin-top: 20px;
+}
+
+.link-1 {
+    font-size: 16px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    background-color: #0082f3;
+    border: 2px solid #0082f3;
+    border-radius: 4px;
+    padding: 10px 30px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.link-1:hover {
+    background-color: #2097ff;
+    border: 2px solid #2097ff;
+}
+
+.link-1:active {
+    background-color: #006bc9;
+    border: 2px solid #006bc9;
+}
+
+.link-2 {
+    font-size: 16px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border: 2px solid #ffffff;
+    border-radius: 4px;
+    padding: 10px 30px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.link-2:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+.link-2:active {
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+/* -------------------------------- BLOCK-2 -------------------------------- */
+
+
+/* --------------------------------------------------------------------------------- */
+
+.about .cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.about .card {
+    width: 300px;
+    border: 2px solid #676770;
+    border-radius: 5px;
+    padding: 36px 16px 36px 16px;
+}
+
+.about .card img {
+    margin-bottom: 20px;
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+}
+
+.about .card h4 {
+    margin-bottom: 16px;
+    font-size: 20px;
+    line-height: 1.5;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: #676770;
+}
+
+/* -------------------------------- BLOCK-3 -------------------------------- */
+
+.services .cards {
+    display: flex;
+    justify-content: space-between;
+}
+
+.services .card {
+    width: 45%;
+}
+
+.services .card img {
+    margin-bottom: 20px;
+}
+
+.services .card h4 {
+    margin-bottom: 20px;
+
+    font-size: 20px;
+    line-height: 1.5;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+}
+
+.services .link-2 {
+    margin-top: 15px;
+}
+
+/* -------------------------------- BLOCK-4 -------------------------------- */
+
+.tabs_nav {
+    margin-bottom: 20px;
+}
+
+.tabs_nav button {
+    padding: 10px 30px;
+    font-size: 16px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #ffffff;
+    background-color: #6a859c;
+    border-radius: 4px;
+}
+
+.tabs_nav button:hover {
+    background-color: #586e81;
+}
+
+.tabs_nav button.active {
+    background-color: #006bc9;
+}
+
+.tabs_nav button.active:hover {
+    background-color: #0059a7;
+}
+
+.tabs_nav button+button {
+    margin-left: 15px;
+}
+
+.tabs_item img {
+    
+    margin-bottom: 15px;
+}
+
+.tabs_item h4 {
+    margin-bottom: 15px;
+    font-size: 30px;
+    line-height: 1.2;
+    color: #676770;
+}
+
+.tabs_desc {
+    max-width: 710px;
+    margin: 0 auto;
+}
+
+/* -------------------------------- FOOTER -------------------------------- */
+
+.footer_desc {
+    padding: 35px 0;
+    background-color: #282936;
+}
+
+.footer_desc h5 {
+    margin-bottom: 20px;
+
+    font-size: 20px;
+    line-height: 1;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #676770;
+}
+
+.footer_desc_container {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 20px 40px;
+}
+
+.footer_desc_container> * {
+    width: 30%;
+    min-width: 220px;
+}
+
+.footer_desc ul {
+    font-size: 14px;
+    color: #6a859c;
+}
+
+.footer_desc a:hover {
+    font-size: 14px;
+    color: #0082f3;
+}
+
+.footer_desc li {
+    height: 30px;
+    position: relative;
+}
+
+.footer_desc li::before {
+    content: "";
+    width: 100%;
+    height: 1px;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    background-color: #54626b;
+}
+
+.footer_social li::before {
+    width: calc(100% - 34px);
+}
+
+.footer_desc li+li {
+    margin-top: 6px;
+}
+
+.footer_social img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    margin-right: 10px;
+    background-color: #6a859c;
+    padding: 1px;
+    border-radius: 50px;
+}
+
+.footer_create {
+    text-align: center;
+    padding: 40px 0;
+    color: #000;
+}
+
+.footer_create p {
+    color: #000;
+}
+
+/* -------------------------------- АДАПТИВ -------------------------------- */
+
+@media (max-width: 830px) {
+    .footer_desc_container {
+        justify-content: space-evenly;
+    }
+}
+
+@media (max-width: 600px) {
+    .services .cards {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .services .card {
+        width: 80%;
+    }
+
+    .titles {
+        margin-bottom: 20px;
+    }
+
+    .tabs_nav button {
+        display: block;
+        margin: 0 auto;
+    }
+
+    .tabs_nav button+button {
+        margin-left: auto;
+        margin-top: 10px;
+    }
+} 
+
+@media (max-width: 400px) {
+    .nav li+li {
+        margin-left: 15px;
+    }
+
+    .title-1 {
+        font-size: 40px;
+        margin-bottom: 50px;
+    }
+
+    .wel_links a {
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .wel_links>*+* {
+        margin-top: 20px;
+    }
+
+    .services .card h4 {
+        font-size: 14px;
+    }
+
+    .services .card a {
+        font-size: 14px;
+    }
+
+}
+
+/* ----------------------------------------- BURGER-MENU --------------------------------------------- */
+
+.menu {
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+}
+
+.menu>li {
+    margin-left: 40px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.menu-button-container {
+    display: none;
+    height: 100%;
+    width: 25px;
+    cursor: pointer;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#menu-toggle {
+    display: none;
+}
+
+.menu-button-container span {
+    display: block;
+    margin: 2px;
+    width: 100%;
+    height: 4px;
+    background: #000000;
+    transition: 0.5s;
+}
+
+#menu-toggle:checked~.menu-button-container span:nth-child(1) {
+    transform: translateY(10px) rotate(45deg);
+}
+
+#menu-toggle:checked~.menu-button-container span:nth-child(2) {
+    opacity: 0;
+}
+
+#menu-toggle:checked~.menu-button-container span:nth-child(3) {
+    transform: translateY(-6px) rotate(-45deg);
+}
+
+/* ------------------------------------- Адаптив бургера ------------------------------------ */
+
+@media (max-width: 600px) {
+    .menu-button-container {
+        display: flex;
+    }
+
+    .menu {
+        position: absolute;
+        top: 10px;
+        margin-top: 70px;
+        left: 0;
+        flex-direction: column;
+        min-width: 100%;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #menu-toggle~.menu li {
+        height: 0;
+        margin: 0;
+        padding: 0;
+        border: 0;
+        transition: 0.3s;
+    }
+
+    #menu-toggle:checked~.menu li {
+        border: 1px solid #9C9C9C;
+        height: 80px;
+        padding: 8px;
+        transition: 0.5s;
+    }
+
+    #menu-toggle:checked~.menu li:hover {
+        height: 80px;
+        transition: 0.5s;
+    }
+
+    .menu>li {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0;
+        padding: 0;
+        min-width: 100%;
+        color: #ffffff;
+        background-color: #282936;
+    }
+
+    .menu>li:not(:last-child) {
+        border-bottom: 2px solid #ffffff;
+    }
+}
